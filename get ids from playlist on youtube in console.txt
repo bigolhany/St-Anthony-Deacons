@@ -1,0 +1,1 @@
+[...document.querySelectorAll('a#video-title')].map((v,i)=>({order: i+1 , title: v.textContent.trim(), id: new URL(v.href).searchParams.get('v')}))
