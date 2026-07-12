@@ -1,3 +1,13 @@
+import { NextResponse } from "next/server";
+
+export async function POST() {
+  return NextResponse.json({
+    message: "API is working",
+  });
+}
+
+
+
 // import { Resend } from "resend";
 
 // // ✅ إنشاء instance خارج الـ function
